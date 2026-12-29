@@ -1,10 +1,10 @@
 # IT Academy
 
-IT Academy uchun moslashuvchan, uch sahifali o'quv sayti.
+HTML imtihoni uchun oddiy, brauzerning standart ko'rinishidan foydalanadigan o'quv sayti.
 
 - `index.html` — bosh sahifa
 - `courses.html` — kurslar, narxlar va jadval
 - `registration.html` — namunaviy ro'yxatdan o'tish formasi
-- `style.css` — barcha sahifalar uchun umumiy dizayn
+- `computer-class_-_Copy.jpg` va `coding-together_-_Copy.jpg` — sahifadagi rasmlar
 
-Sayt GitHub Pages orqali joylanadi. Ro'yxatdan o'tish formasi namuna bo'lib, ma'lumotlarni serverga yubormaydi.
+Forma faqat namuna: u ma'lumotlarni serverga yubormaydi. GitHub Pages'da joylash uchun repository Settings → Pages bo'limida GitHub Actions manbasini yoqish kerak.

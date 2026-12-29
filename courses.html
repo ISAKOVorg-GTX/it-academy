@@ -3,53 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="IT Academy kurslari, davomiyligi, dars jadvali va oylik narxlari.">
   <title>Kurslar — IT Academy</title>
-  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Asosiy mazmunga o'tish</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="IT Academy bosh sahifa"><span class="brand-mark">IT</span><span>IT <strong>Academy</strong></span></a>
-      <nav class="main-nav" aria-label="Asosiy navigatsiya">
-        <a href="index.html">Bosh sahifa</a><a class="active" href="courses.html" aria-current="page">Kurslar</a><a href="registration.html">Ro'yxatdan o'tish</a><a href="index.html#contact">Aloqa</a>
-      </nav>
-      <a class="button button-small header-cta" href="registration.html">Kursga yozilish <span aria-hidden="true">↗</span></a>
-    </div>
-  </header>
+  <a href="#main">Asosiy mazmunga o'tish</a>
+  <br>
+  IT Academy · HTML imtihoni uchun namuna
+  <br>
+  <nav aria-label="Asosiy navigatsiya">
+    <a href="index.html">Bosh sahifa</a> |
+    <a href="courses.html">Kurslar</a> |
+    <a href="registration.html">Ro'yxatdan o'tish</a> |
+    <a href="index.html#contact">Aloqa</a>
+  </nav>
+  <hr>
+
   <main id="main">
-    <section class="page-hero">
-      <div class="container"><p class="eyebrow"><span class="eyebrow-dot"></span> O'zingizga mos yo'nalishni toping</p><h1>IT Academy <span>kurslari</span></h1><p>Yo'nalishlarni muddat, dars vaqti va oylik narx bo'yicha solishtiring.</p></div>
-    </section>
-    <section class="section courses-section">
-      <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">Ta'lim yo'nalishlari</p><h2>Qiziqishingizga mos kurs</h2></div><p>Birinchi sinov darsida qatnashish bepul.</p></div>
-        <div class="course-grid">
-          <article class="course-card"><div class="course-top"><span class="course-icon purple" aria-hidden="true">&lt;/&gt;</span><span class="course-tag">Eng ommabop</span></div><p class="course-kicker">Dasturlash</p><h3>Frontend Development</h3><p class="course-description">Zamonaviy va interaktiv veb-sahifalar yaratish asoslari.</p><div class="course-meta"><span>◷ 4 oy</span><span>♧ Du, Chor, Ju</span></div><div class="course-bottom"><span><strong>600 000</strong> so'm <small>/ oy</small></span><a href="registration.html" aria-label="Frontend Development kursiga yozilish">↗</a></div></article>
-          <article class="course-card"><div class="course-top"><span class="course-icon blue" aria-hidden="true">Py</span><span class="course-tag tag-muted">Boshlovchilar uchun</span></div><p class="course-kicker">Dasturlash</p><h3>Python Programming</h3><p class="course-description">Dasturlash mantiqi va Python tilining amaliy imkoniyatlari.</p><div class="course-meta"><span>◷ 5 oy</span><span>♧ Se, Pay, Sha</span></div><div class="course-bottom"><span><strong>700 000</strong> so'm <small>/ oy</small></span><a href="registration.html" aria-label="Python Programming kursiga yozilish">↗</a></div></article>
-          <article class="course-card"><div class="course-top"><span class="course-icon orange" aria-hidden="true">✳</span><span class="course-tag tag-muted">Ijodiy yo'nalish</span></div><p class="course-kicker">Dizayn</p><h3>Graphic Design</h3><p class="course-description">Vizual g'oyalarni tushunarli va jozibali dizaynga aylantiring.</p><div class="course-meta"><span>◷ 3 oy</span><span>♧ Du, Chor, Ju</span></div><div class="course-bottom"><span><strong>650 000</strong> so'm <small>/ oy</small></span><a href="registration.html" aria-label="Graphic Design kursiga yozilish">↗</a></div></article>
-        </div>
-        <div class="price-note"><span class="note-icon" aria-hidden="true">✦</span><p><strong>Maxsus taklif</strong><br>Frontend kursining oylik narxi <del>600 000 so'm</del> <mark>500 000 so'm</mark>. Birinchi dars bepul!</p></div>
-        <div class="table-wrap">
-          <table>
-            <caption>Kurslar haqida qisqacha</caption>
-            <thead><tr><th scope="col">№</th><th scope="col">Kurs</th><th scope="col">Muddat</th><th scope="col">Dars vaqti</th><th scope="col">Oylik narx</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">1</th><td><strong>Frontend Development</strong></td><td>4 oy</td><td>Du, Chor, Ju · 17:00–19:00</td><td>600 000 so'm</td></tr>
-              <tr><th scope="row">2</th><td><strong>Python Programming</strong></td><td>5 oy</td><td>Se, Pay, Sha · 14:00–16:00</td><td>700 000 so'm</td></tr>
-              <tr><th scope="row">3</th><td><strong>Graphic Design</strong></td><td>3 oy</td><td>Du, Chor, Ju · 09:00–11:00</td><td>650 000 so'm</td></tr>
-            </tbody>
-            <tfoot><tr><th colspan="4" scope="row">Jami oylik narx (chegirmasiz)</th><td><strong>1 950 000 so'm</strong></td></tr></tfoot>
-          </table>
-        </div>
-        <p class="fine-print">Narx va jadval imtihon uchun shartli.</p>
-        <div class="extras"><div><p class="eyebrow">Qo'shimcha yo'nalishlar</p><h2>Bilimni kengaytiring</h2></div><div class="extra-tags"><span>Ingliz tili</span><span>Rus tili</span><span>Matematika</span><span>Kimyo</span></div></div>
-        <p class="fine-print">Matematika mashqi: x<sup>2</sup> + y<sup>2</sup> = 25. Kimyo mashqi: H<sub>2</sub>O va CO<sub>2</sub>.</p>
-        <div class="enroll-banner"><div><h2>O'zingizga mos kursni topdingizmi?</h2><p>Ro'yxatdan o'ting va sinov darsida qatnashing.</p></div><a class="button" href="registration.html">Kursga yozilish <span aria-hidden="true">→</span></a></div>
-      </div>
-    </section>
+    <h1>IT Academy kurslari</h1>
+    <p>Yo'nalishlarni muddat, dars vaqti va oylik narx bo'yicha solishtiring.</p>
+    <h2>IT yo'nalishlari</h2>
+    <table>
+      <caption>Oylik narxlar so'mda</caption>
+      <thead>
+        <tr><th scope="col">№</th><th scope="col">Kurs</th><th scope="col">Muddat</th><th scope="col">Dars vaqti</th><th scope="col">Oylik narx</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">1</th><td><strong>Frontend Development</strong></td><td>4 oy</td><td>Du, Chor, Ju<br>17:00–19:00</td><td>600 000</td></tr>
+        <tr><th scope="row">2</th><td><strong>Python Programming</strong></td><td>5 oy</td><td>Se, Pay, Sha<br>14:00–16:00</td><td>700 000</td></tr>
+        <tr><th scope="row">3</th><td><strong>Graphic Design</strong></td><td>3 oy</td><td>Du, Chor, Ju<br>09:00–11:00</td><td>650 000</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><th colspan="4" scope="row">Jami oylik narx (chegirmasiz)</th><td>1 950 000</td></tr>
+      </tfoot>
+    </table>
+    <p>Narx va jadval imtihon uchun shartli.</p>
+
+    <h2>Maxsus taklif</h2>
+    <p>Frontend kursining oylik narxi <del>600 000 so'm</del> <mark><strong>500 000 so'm</strong></mark>.</p>
+    <h3>Birinchi dars bepul!</h3>
+
+    <h2>Qo'shimcha yo'nalishlar</h2>
+    <h3>Tillar</h3>
+    <ul><li>Ingliz tili</li><li>Rus tili</li></ul>
+    <h3>Matematika va kimyo</h3>
+    <p>Matematika mashqi — x<sup>2</sup> + y<sup>2</sup> = 25.<br>Kimyo mashqi — H<sub>2</sub>O va CO<sub>2</sub></p>
+
+    <p><a href="registration.html">Kurslarga yozilish</a></p>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">IT</span><span>IT <strong>Academy</strong></span></a><p>Har bir katta loyiha birinchi kichik qadamdan boshlanadi.</p><span class="copyright">© IT Academy · O'quv loyihasi</span></div></footer>
+
+  <footer id="contact">
+    <hr>
+    <p>© 2026 IT Academy · O'quv loyihasi</p>
+    <a href="mailto:info@example.com">info@example.com</a>
+  </footer>
 </body>
 </html>
